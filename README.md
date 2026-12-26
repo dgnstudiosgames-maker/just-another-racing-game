@@ -3,4 +3,4 @@
 Multiplayer browser racing game for up to 6 drivers: 41 maps, 50 vehicles,
 3D, bots, shop, Battle Pass and radio.
 
-Play: https://dgnstudiosgames-maker.github.io/just-another-racing-game/?v=65
+Play: https://dgnstudiosgames-maker.github.io/just-another-racing-game/?v=66
